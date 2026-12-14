@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <meta name="description" content="Fudiyyah Model School admission application form demo.">
+        <title>Fudiyyah Model School | Admission</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="fudiyyah-admission.js" defer></script>
+    </head>
+    <body class="admission-page">
+    <main class="form-container">
+        <a class="portal-return-link" href="index.html">Back to Portal</a>
+        <header class="header">
+            <h1>Fudiyyah Model School</h1>
+            <h2>Official Admission Application Form</h2>
+            <p>Academic Session: 2026 / 2027</p>
+        </header>
+        <form id="admission-form" action="#" method="POST">
+            <fieldset>
+                <legend>1. Student's Information</legend>
+                <div class="form-row">
+                    <div class="form-group"><label for="surname">Surname:</label><input type="text" id="surname" name="surname" placeholder="Enter surname" required></div>
+                    <div class="form-group"><label for="firstname">First & Middle Name:</label><input type="text" id="firstname" name="firstname" placeholder="Enter first and middle names" required></div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group"><label for="dob">Date of Birth:</label><input type="date" id="dob" name="dob" required></div>
+                    <div class="form-group"><label for="gender">Gender:</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="gender" value="male" required> Male</label>
+                            <label><input type="radio" name="gender" value="female" required> Female</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group"><label for="class-applying">Class Applying For:</label>
+                        <select id="class-applying" name="class_applying" required>
+                            <option value="">-- Select Class --</option>
+                            <option value="nursery">Nursery 1 - 2</option>
+                            <option value="primary">Primary 1 - 6</option>
+                            <option value="jss1">JSS 1</option>
+                            <option value="jss2">JSS 2</option>
+                            <option value="sss1">SSS 1</option>
+                        </select>
+                    </div>
+                    <div class="form-group"><label for="religion">Religion:</label><input type="text" id="religion" name="religion" placeholder="e.g. Islam, Christianity"></div>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>2. Parent / Guardian Information</legend>
+                <div class="form-row">
+                    <div class="form-group"><label for="guardian-name">Full Name:</label><input type="text" id="guardian-name" name="guardian_name" required></div>
+                    <div class="form-group"><label for="relationship">Relationship to Student:</label><input type="text" id="relationship" name="relationship" placeholder="e.g. Father, Mother, Uncle" required></div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group"><label for="phone">Phone Number:</label><input type="tel" id="phone" name="phone" placeholder="08012345678" required></div>
+                    <div class="form-group"><label for="email">Email Address:</label><input type="email" id="email" name="email" placeholder="parent@example.com" required></div>
+                </div>
+                <div class="form-group" style="margin-top: 15px;"><label for="address">Residential Address:</label><textarea id="address" name="address" rows="2" placeholder="Enter full residential address" required style="resize: vertical;"></textarea></div>
+            </fieldset>
+            <fieldset>
+                <legend>3. Previous School Record (If Applicable)</legend>
+                <div class="form-row">
+                    <div class="form-group"><label for="prev-school">Name of Previous School:</label><input type="text" id="prev-school" name="prev_school" placeholder="Leave blank if this is first entry"></div>
+                    <div class="form-group"><label for="last-class">Last Class Completed:</label><input type="text" id="last-class" name="last_class" placeholder="e.g. Primary 5"></div>
+                </div>
+            </fieldset>
+            <div class="declaration-box">
+                <input type="checkbox" id="declaration" name="declaration" required>
+                <label for="declaration"><p><strong>Declaration:</strong> I hereby declare that all the information provided in this application is true, complete, and accurate to the best of my knowledge. I understand that any false declaration may lead to the withdrawal of admission by the school management.</p></label>
+            </div>
+            <p class="status" role="status" aria-live="polite"></p>
+            <button type="submit" class="submit-btn">Submit Application</button>
+        </form>
+    </main>
+</body>
+</html>
